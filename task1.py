@@ -1,0 +1,6 @@
+
+name = input("Enter your name: ")
+goal = input("Enter your Daily Goal: ")
+with open("journal.txt", "a") as file:
+    file.write(f"{name}: {goal}\n")
+print("Your entry has been saved to journal.txt")
